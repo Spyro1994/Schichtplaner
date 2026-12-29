@@ -1,0 +1,26 @@
+ShiftVario 12.0 – Gesamtpaket mit PDF-Einrichtungsassistent (29.12.2026)
+
+UPDATE – BESTEHENDE DATEN SCHÜTZEN
+1. Auf der bisherigen Website, im bisherigen Browser, Einstellungen > Datensicherung > Exportieren. Die Datei enthält sensible persönliche Werte; privat aufbewahren. Jeder Kollege sichert nur seine eigenen Daten.
+2. Alle mitgelieferten App-Dateien samt Ordner vendor/ gemeinsam im bisherigen Website-Verzeichnis ersetzen bzw. hinzufügen. Die Ordnerstruktur und Dateinamen beibehalten, insbesondere die .mjs-Dateien. Nicht nur index.html ersetzen. Die bisherige Website-Adresse (HTTPS, Host und Pfad) unverändert lassen. Keine Browser-/Websitedaten löschen. ANLEITUNG.txt ist kein erforderlicher Bestandteil der Website.
+3. Offene Eingaben speichern, alle ShiftVario-Fenster schließen, die Website neu öffnen. Kalender, eigene Rotationen, Schichtarten, Einstellungen, Konten, Zeitbuchungen, Nebenjobs, Vergütungsprofile und Referenzen prüfen.
+4. Sollten Daten fehlen: zuerst prüfen, ob wirklich dieselbe Website und dasselbe Browserprofil benutzt werden. Die eigene JSON-Sicherung kann unter Einstellungen > Datensicherung importiert werden. Die vollständige Wiederherstellung ersetzt nach Bestätigung den aktuellen Datenstand.
+
+INSTALLATION UND OFFLINE
+Die vollständige App über HTTPS bereitstellen (für lokale Tests ist localhost möglich). Einmal online öffnen, in Einstellungen den Offline-Status prüfen. Auf iOS Safari: Teilen > Zum Home-Bildschirm; auf Android/Chrome ggf. Browsermenü oder angebotene Installationsschaltfläche. Einige Installationsarten nutzen getrennten Browserspeicher: vorher sichern, danach bei Bedarf dieselbe eigene Sicherung importieren. Aus einer lokal geöffneten HTML-Datei sind App-Installation und Offline-Cache nicht garantiert.
+
+KALENDER UND ERINNERUNGEN
+Einstellungen > Kalender exportieren (.ics): Zeitraum und gewünschte Inhalte auswählen. Optional Erinnerungen vor zeitlich festgelegten Schichten. In persönlichen Kalender importieren. Keine Live-Synchronisierung oder eigenständige Hintergrund-Push-Funktion; Kalenderprogramm verwaltet die Termine und Erinnerungen. Erneute Importe können Termine duplizieren; separater Kalender empfohlen. Keine Gehaltsbeträge im ICS-Export.
+
+PDF-EINRICHTUNGSASSISTENT
+1. Unter Einstellungen > PDF-Einrichtungsassistent öffnen (Verdienst & Zeitkonto muss aktiviert sein); alternativ in Verdienst > PDF-Einrichtungsassistent.
+2. Eigene PDF-Lohnabrechnungen und Monatsjournale per Mehrfachauswahl auswählen (max. 150 Dateien pro Durchlauf; max. 20 MB bzw. 100 Seiten pro Datei). Falls nötig eigenes PDF-Passwort eingeben. Bei verschiedenen Passwörtern in getrennten Durchläufen arbeiten.
+3. PDFs analysieren. Erkannte Monatswerte, Positionsdaten, Zuschläge und Warnungen prüfen. Doppelte Belege werden erkannt. Bei widersprüchlichen Fassungen nur die richtige auswählen; Konflikte mit vorhandenen Werten werden übersprungen. Nur Dokumente derselben Person verwenden.
+4. Optionale Vorschläge für erstes Vergütungsprofil, Netto-Schätzung und Zeitkonto-Anfangsbestand ausdrücklich auswählen und prüfen. Vorhandene Einstellungen werden nicht ersetzt. Zuschlagssätze werden aus den Belegen angezeigt, aber genaue Zeitfenster und steuerliche Regeln müssen im Vergütungsprofil bestätigt werden. Keine Schichtrotation oder Urlaubstage werden aus Summen erraten.
+5. Übernehmen bestätigen. Die Daten werden als lokale Referenzwerte gespeichert; die Original-PDFs, das Passwort und die Personalnummer werden nicht gespeichert oder hochgeladen. Die PDF.js-Bibliothek ist im Ordner vendor/pdfjs enthalten und benötigt für die Dateianalyse keine externen Dienste. Lesbare Text-PDFs in den unterstützten Layouts sind Voraussetzung; ein Bildscan ohne Textschicht und unbekannte Layouts werden abgelehnt. Leere/unklare Werte bleiben unbekannt.
+
+VERDIENST UND DATENSCHUTZ
+Alle Daten, die in der App eingegeben/importiert werden, bleiben im jeweiligen Browserspeicher. Referenz-JSON ist optional, nicht erforderlich. Dieses Paket enthält weder private Abrechnungen noch private Referenzwerte anderer Personen. Direkter PDF-Import unterstützt die getesteten Text-PDF-Formate der Lohnabrechnungen und Monatsjournale. Die Verdienstprognose ist eine Schätzung, kein amtlicher Lohnnachweis. Rechtliche Anbieter- und Datenschutzhinweise in der App sind noch unvollständig; vor öffentlicher Freigabe vervollständigen und prüfen.
+
+PRÜFUNGEN
+85 App-Regressionstests (inklusive historischer Quellstände und echtem PDF-Archiv im isolierten Testspeicher), 29 PWA-Prüfungen mit simulierten Browser-APIs, 12 PDF-Extraktionstests und 10 Parser-Tests bestanden (136 gesamt). Der Test mit 72 Original-PDFs ergab 71 verschiedene Belege über 37 Monate, 560/560 exakt übereinstimmende Kernwerte und keine Belegkonflikte. Kein Test mit tatsächlichen Daten der Kollegen. JavaScript-Syntax und statische HTML-IDs geprüft. Echtgeräte, Safari/Android, native Kalender-Imports, Layout sowie Live-Bereitstellung sind nicht end-to-end geprüft worden. Die App wurde nicht veröffentlicht. Vor einer breiten Freigabe empfiehlt sich ein Test mit eigener Sicherung an der bisherigen Website-Adresse.
