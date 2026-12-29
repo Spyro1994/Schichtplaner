@@ -1,6 +1,6 @@
 'use strict';
 // Bump APP_VERSION whenever the shipped app shell changes.
-const APP_VERSION = '12.0-pdf-video-hours-timeoff-choice';
+const APP_VERSION = '12.0-pdf-video-hours-timeoff-compact';
 const scope = new URL(self.registration.scope);
 const cachePrefix = 'shiftvario-shell:' + scope.href + ':';
 const cacheName = cachePrefix + APP_VERSION;
